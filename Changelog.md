@@ -1,5 +1,4 @@
-## Changelog
-### 2.5
+## 2.5
   - CP is now saved.
   - Added cp log in command chat. Players can now see who's sending CP.
   - Perf Code improvements.
@@ -20,7 +19,7 @@
   - Added DAZZLER defense for the device truck, added to both sides. Type of electronic warfare defense to confuse incoming guided missiles in a dome of 300m around truck, also effects outgoing.  We'll likely dive into EW in 2.6 and make more fun stuff.
   - Removed the Hint when near a repair or rearm source and replaced it with a green line under the lower right OSD.
 
-### 2.4
+## 2.4
   - Price Adjustments after months of data
   - Extended Mortar rearm delays
   - Edits to map to prevent explosions on spawn
@@ -36,7 +35,7 @@
   - Town AI spawn in combat mode.
   - Mission End Timer @ 6 hours.
 
-### 2.3
+## 2.3
   - Price Adjustments based on use.
   - Performance tweaks thanks to Korbels
   - Team Switch Revert
@@ -48,7 +47,7 @@
   - Possible Teleport bug fix
   - Sector Voting Bug Fix
 
-### 2.2.0004
+## 2.2.0004
   - Price Adjustments 1.2 - More expensive jets, cheaper INF
   - Drongos TROPHY System - Fully working, might needs tweaking.
   - Added "Push & Hold I for menu" on map
@@ -56,7 +55,7 @@
   - Sector Reset Cheaper at 500
   - More AI in early game overall, no AI when players > 40.
 
-### 2.2.0003
+## 2.2.0003
   - Added Stealth jets
   - Added new Helis/VTOLs
   - blackfish Inf B_T_VTOL_01_infantry_F
@@ -69,20 +68,20 @@
   - Doubled CP cost of Mortars
   - Revamped AI buddy system, More AI buddies and more modular system
 
-### 2.2.0002
+## 2.2.0002
   - GOM script fix
   - 80% fix for setOwner bug
   - Tiered Rearming
   - Added Arty
 
-### 2.2.0001
+## 2.2.0001
   - Vehicles now spawn on the ground
   - Minor tweaks to heli spawn code
   - Minor tweaks to jet spawn code
   - Minor tweaks to Kavala
   - Doubled spawn protection timer
 
-### 2.1.0009
+## 2.1.0009
   - Fixed some first time player spawns being in the ocean
   - Randomized AI Vehicle locations spawning at non-randomized zones
   - Inf and Vehicles now spawn on the ground
@@ -91,21 +90,21 @@
   - Helis/VTOLs now spawn on the player
   - Kavala heliport added back
 
-### 2.2.0000
+## 2.2.0000
   - Prices for vehicles and aircraft overhauled.
 
-### 2.1.0008
+## 2.1.0008
   - Removed all mines from arsenal
   - Increased cost of Exp crates by 3x
   - All mines are deleted from the map when a zone is captured
   - Friendly fire penalty is 3x more painful
 
-### 2.1.0007
+## 2.1.0007
   - Vec Ammo Box cost adjusted to prevent abuse
   - Corpse and Asset cleanup code Improved
   - Kavala removed as a heliport until Heli spawn code is improved
 
- ### 2.1.0006
+ ## 2.1.0006
   - Reduced number of votes required to reset a sector
   - Reduced CP cost to start a target reset sector vote
   - Increased player count before AI buddy reduction
@@ -116,18 +115,18 @@
   - Reduced AI enemies per town to help with server/network performance
   - Improved flight profile/waypoints of AI aircraft
 
-### 2.1.0005
+## 2.1.0005
   - Fix for unflip script on MP servers 
   - Minor changes to spawn tables/numbers for official servers
 
-### 2.1.0004
+## 2.1.0004
   - Dynamic AI buddy count working on dedi servers
 
-### 2.1.0003
+## 2.1.0003
   - Fixed fast travel to friendly sector zoom bug
 
-### 2.1.0002
+## 2.1.0002
   - Fixed capping height to be 25 meters-ish
 
-### 2.1.0001
+## 2.1.0001
   - Baseline version number
