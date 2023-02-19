@@ -1,4 +1,4 @@
-# Welcome to the warlords redux wiki!
+###  Welcome to the warlords redux wiki!
 Warlords Redux 2.5 is a community upgrade project for the Original Warlords Redux. The project's goal is to improve on BI vision of warlords with bugfixes and more balanced user experience while staying compatable with official servers for the best player count.
 
 ## Links
