@@ -1,1 +1,6 @@
 # Get CP
+This must be executed on the server or else it won't do anything.
+
+**uid**: The player uid of the unit you want to give CP to. See also: https://community.bistudio.com/wiki/getPlayerUID  
+**amount**: The amount yo uwan't to give the person.  
+[**uid**, **amount**] spawn BIS_fnc_WL2_fundsDatabaseWrite;
