@@ -8,3 +8,5 @@ On the server we've blocked close to as much commands as possible to reduce a ch
 See also: https://community.bistudio.com/wiki/Arma_3:_CfgDisabledCommands
 
 # RE Security
+Remote executing files or code is whitelisted meaning cheaters can't do as much to other people or modify their game.  
+See also: https://community.bistudio.com/wiki/Arma_3:_CfgRemoteExec
