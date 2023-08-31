@@ -19,6 +19,6 @@ className: classname from: https://community.bistudio.com/wiki/Arma_3:_Assets or
 cost: The amount that the vehicle costs.  
 ["className", cost],  
 
-Example: ["B_Quadbike_01_F", 20]
+Example: ["B_Quadbike_01_F", 20],
 
 ![](https://media.discordapp.net/attachments/492954339183165440/1146758220610801695/Desktop_Screenshot_2023.08.31_-_12.13.46.07.png?width=1598&height=935)
