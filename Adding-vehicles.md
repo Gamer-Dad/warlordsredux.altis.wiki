@@ -9,6 +9,8 @@ class *className* {cost = *cost*; requirements[]={*requirements*};};
 Example: class B_Quadbike_01_F {cost =  20; requirements[]={};}; //Vehicle
 Example: class B_Plane_Fighter_01_F {cost =  30000; requirements[]={"A"};}; //Aircraft
 
+![](https://cdn.discordapp.com/attachments/492954339183165440/1146749531120214036/Desktop_Screenshot_2023.08.31_-_12.12.42.32.png)
+
 # Server Side:
 Because we use a new security system for CP handling to stop cheaters you must also add these costs to the server file.
 Go to Functions >> server >> fn-WL2_tablesSetUp.sqf where you will add the vehicle to the "BIS_WL2_costs" costs hashMap like so:
@@ -18,3 +20,5 @@ cost: The amount that the vehicle costs.
 ["className", cost],
 
 Example: ["B_Quadbike_01_F", 20]
+
+![](https://cdn.discordapp.com/attachments/492954339183165440/1146749711873753098/Desktop_Screenshot_2023.08.31_-_12.13.46.07.png)
