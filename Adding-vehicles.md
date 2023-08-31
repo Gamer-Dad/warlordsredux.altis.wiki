@@ -1,13 +1,13 @@
 # Client Side:
-In the requisitions.hpp file you will see a list of all vehicles for both NATO and CSAT. To add vehicles or infantry or aircrafts simply get the classname of the vehicle and add it to the list like so:
+In the requisitions.hpp file you will see a list of all vehicles for both NATO and CSAT. To add vehicles or infantry or aircrafts simply get the classname of the vehicle and add it to the list like so:  
 
-className: classname from: https://community.bistudio.com/wiki/Arma_3:_Assets or from your custom mod
-cost: The amount that will be shown the vehicle costs.
-requirements: "W","A","H" (Harbor, Airfield, Helipad).
-class *className* {cost = *cost*; requirements[]={*requirements*};};
+className: classname from: https://community.bistudio.com/wiki/Arma_3:_Assets or from your custom mod  
+cost: The amount that will be shown the vehicle costs.  
+requirements: "W","A","H" (Harbor, Airfield, Helipad).  
+class *className* {cost = *cost*; requirements[]={*requirements*};};  
 
-Example: class B_Quadbike_01_F {cost =  20; requirements[]={};}; //Vehicle
-Example: class B_Plane_Fighter_01_F {cost =  30000; requirements[]={"A"};}; //Aircraft
+Example: class B_Quadbike_01_F {cost =  20; requirements[]={};}; //Vehicle  
+Example: class B_Plane_Fighter_01_F {cost =  30000; requirements[]={"A"};}; //Aircraft  
 
 ![](https://cdn.discordapp.com/attachments/492954339183165440/1146749531120214036/Desktop_Screenshot_2023.08.31_-_12.12.42.32.png)
 
