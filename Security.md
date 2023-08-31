@@ -4,5 +4,7 @@ I've made a video where i explain how it works: https://www.youtube.com/watch?v=
 ![Visual image of how the code works](https://cdn.discordapp.com/attachments/819283419749416960/1140363011211673640/Desktop_Screenshot_2023.08.12_-_21.14.10.15.png)
 
 # Command security
+On the server we've blocked close to as much commands as possible to reduce a cheaters ability to cheat.  
+See also: https://community.bistudio.com/wiki/Arma_3:_CfgDisabledCommands
 
 # RE Security
