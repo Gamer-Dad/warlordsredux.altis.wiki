@@ -13,11 +13,11 @@ Example: class B_Plane_Fighter_01_F {cost =  30000; requirements[]={"A"};}; //Ai
 
 # Server Side:
 Because we use a new security system for CP handling to stop cheaters you must also add these costs to the server file.
-Go to Functions >> server >> fn-WL2_tablesSetUp.sqf where you will add the vehicle to the "BIS_WL2_costs" costs hashMap like so:
+Go to Functions >> server >> fn-WL2_tablesSetUp.sqf where you will add the vehicle to the "BIS_WL2_costs" costs hashMap like so:  
 
-className: classname from: https://community.bistudio.com/wiki/Arma_3:_Assets or from your custom mod
-cost: The amount that the vehicle costs.
-["className", cost],
+className: classname from: https://community.bistudio.com/wiki/Arma_3:_Assets or from your custom mod  
+cost: The amount that the vehicle costs.  
+["className", cost],  
 
 Example: ["B_Quadbike_01_F", 20]
 
