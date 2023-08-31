@@ -9,7 +9,7 @@ class *className* {cost = *cost*; requirements[]={*requirements*};};
 Example: class B_Quadbike_01_F {cost =  20; requirements[]={};}; //Vehicle  
 Example: class B_Plane_Fighter_01_F {cost =  30000; requirements[]={"A"};}; //Aircraft  
 
-![](https://media.discordapp.net/attachments/492954339183165440/1146758220610801695/Desktop_Screenshot_2023.08.31_-_12.13.46.07.png?width=1598&height=935)
+![](https://media.discordapp.net/attachments/492954339183165440/1146758220275261581/Desktop_Screenshot_2023.08.31_-_12.12.42.32.png?width=711&height=935)
 
 # Server Side:
 Because we use a new security system for CP handling to stop cheaters you must also add these costs to the server file.
@@ -21,4 +21,4 @@ cost: The amount that the vehicle costs.
 
 Example: ["B_Quadbike_01_F", 20]
 
-![](https://cdn.discordapp.com/attachments/492954339183165440/1146749711873753098/Desktop_Screenshot_2023.08.31_-_12.13.46.07.png)
+![](https://media.discordapp.net/attachments/492954339183165440/1146758220610801695/Desktop_Screenshot_2023.08.31_-_12.13.46.07.png?width=1598&height=935)
