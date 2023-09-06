@@ -7,6 +7,6 @@ This must be executed on the server or else it won't do anything.
 [**uid**, **amount**] spawn BIS_fnc_WL2_fundsDatabaseWrite;
 
 # Kill all AAF units and vehicles
-This must be executed on the server.
-**Code:**
+This must be executed on the server.  
+**Code:**  
 {_x setDamage 1} forEach (allUnits select {side _x == Independent && (alive _x)});  
