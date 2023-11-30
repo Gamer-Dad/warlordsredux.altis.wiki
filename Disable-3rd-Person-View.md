@@ -2,7 +2,7 @@
 2 Files must be updated for this: 
 
 ## Code file 
-..\Scripts\MRTM\fn_settingsMenu.fsm 
+..\Scripts\MRTM\fn_settingsMenu.fsm
 Edit line 108: Remove *&& {(profileNamespace getVariable ["", false])}* 
 ![Before:](https://cdn.discordapp.com/attachments/492954339183165440/1179840069461360690/Desktop_Screenshot_2023.11.30_-_18.32.46.38.png?ex=657b3eb0&is=6568c9b0&hm=5d896d2219630a96c94697f588a94c7237777a04e26ce5571af1c2631acc87bf&) 
 ![After:](https://cdn.discordapp.com/attachments/492954339183165440/1179840078118387822/Desktop_Screenshot_2023.11.30_-_18.33.00.06.png?ex=657b3eb2&is=6568c9b2&hm=bd039b905c25c59902a38b23701f9f8daa9075ad23408e1440ea372bb7022049&)
