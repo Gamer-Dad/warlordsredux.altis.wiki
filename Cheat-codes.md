@@ -9,4 +9,4 @@ _amount: The amount yo uwan't to give the person.
 # Kill all AAF units and vehicles
 This must be executed on the server.  
 **Code:**  
-{_x setDamage 1} forEach (allUnits select {side _x == Independent && (alive _x)});  
+`{_x setDamage 1} forEach (allUnits select {side _x == Independent && (alive _x)});`
