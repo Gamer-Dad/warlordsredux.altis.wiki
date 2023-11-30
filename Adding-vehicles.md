@@ -4,10 +4,10 @@ In the requisitions.hpp file you will see a list of all vehicles for both NATO a
 className: classname from: https://community.bistudio.com/wiki/Arma_3:_Assets or from your custom mod  
 cost: The amount that will be shown the vehicle costs.  
 requirements: "W","A","H" (Harbor, Airfield, Helipad).  
-class *className* {cost = *cost*; requirements[]={*requirements*};};  
+`class *className* {cost = *cost*; requirements[]={*requirements*};};`  
 
-Example: class B_Quadbike_01_F {cost =  20; requirements[]={};}; //Vehicle  
-Example: class B_Plane_Fighter_01_F {cost =  30000; requirements[]={"A"};}; //Aircraft  
+Example: `class B_Quadbike_01_F {cost =  20; requirements[]={};};` //Vehicle  
+Example: `class B_Plane_Fighter_01_F {cost =  30000; requirements[]={"A"};};` //Aircraft  
 
 ![](https://media.discordapp.net/attachments/492954339183165440/1146758220275261581/Desktop_Screenshot_2023.08.31_-_12.12.42.32.png?width=711&height=935)
 
@@ -17,8 +17,8 @@ Go to Functions >> server >> fn-WL2_tablesSetUp.sqf where you will add the vehic
 
 className: classname from: https://community.bistudio.com/wiki/Arma_3:_Assets or from your custom mod  
 cost: The amount that the vehicle costs.  
-["className", cost],  
+`["className", cost],`  
 
-Example: ["B_Quadbike_01_F", 20],
+Example: `["B_Quadbike_01_F", 20],`
 
 ![](https://media.discordapp.net/attachments/492954339183165440/1146758220610801695/Desktop_Screenshot_2023.08.31_-_12.13.46.07.png?width=1598&height=935)
