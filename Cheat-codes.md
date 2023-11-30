@@ -5,7 +5,7 @@ _uid: The player uid of the unit you want to give CP to. See also: https://commu
 _amount: The amount yo uwan't to give the person.  
 **Code:**  
 `
-_uid = getPlayerUID player;
+_uid = getPlayerUID player;  
 _amount call BIS_fnc_WL2_fundsDatabaseWrite;
 `
 
